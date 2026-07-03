@@ -1,0 +1,106 @@
+# The Squishi land — Generative Engine Optimization Map
+
+> An online store dedicated to selling squishies — soft, squeezable collectible toys that are popular among kids, teens, and stress-relief enthusiasts. The brand revolves around fun, cuteness, and tactile satisfaction, with a playful and colorful identity that appeals to a wide audience of squishy lovers and collectors.
+
+---
+
+## Pages
+
+### בית
+https://the-squishi-land-5ccf50da.zappy5.app
+חנות הסקווישים המובילה בישראל מציעה אוסף ענק של צעצועים רכים וסוחטים לכל גיל. התחילו לאסוף עוד היום והכניסו צבע ושמחה לחיים!
+
+### עולמות סקווישי
+https://the-squishi-land-5ccf50da.zappy5.app/squishy-worlds
+הכירו את עולמות הסקווישי השונים — מחיות חמודות ועד דמויות פנטזיה. כל עולם מציע חוויית מישוש ייחודית שתגרום לכם לרצות את כולם!
+
+### מדריך לאספן
+https://the-squishi-land-5ccf50da.zappy5.app/collector-guide
+המדריך השלם לאספני סקווישים: טיפים לבחירה, טיפול נכון ושדרוג האוסף. הפיכו כל לחיצה לחוויה מושלמת והפכו למומחים אמיתיים!
+
+### אודות
+https://the-squishi-land-5ccf50da.zappy5.app/about
+הכירו את החזון שלנו — להפיץ אושר ורוגע דרך סקווישים איכותיים. אנחנו בוחרים כל פריט באהבה כדי להבטיח לכם את חוויית המישוש הכי כיפית שיש.
+
+### צור קשר
+https://the-squishi-land-5ccf50da.zappy5.app/contact
+יש שאלה על משלוח, הזמנה מיוחדת או סתם בא לכם לשתף אותנו באהבה לסקווישים? צרו קשר עכשיו — אנחנו תמיד כאן עם חיוך ותשובה מהירה!
+
+### Products
+https://the-squishi-land-5ccf50da.zappy5.app/products
+המוצרים שלנו - The Squishi land
+
+### Cart
+https://the-squishi-land-5ccf50da.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://the-squishi-land-5ccf50da.zappy5.app/checkout
+תשלום
+
+### Login
+https://the-squishi-land-5ccf50da.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://the-squishi-land-5ccf50da.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://the-squishi-land-5ccf50da.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://the-squishi-land-5ccf50da.zappy5.app/product/:slug
+פרטי המוצר - The Squishi land
+
+### Category
+https://the-squishi-land-5ccf50da.zappy5.app/category/:slug
+מוצרים - The Squishi land
+
+### תודה שפניתם אלינו
+https://the-squishi-land-5ccf50da.zappy5.app/thank-you
+The Squishi land - תודה שפניתם אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://the-squishi-land-5ccf50da.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://the-squishi-land-5ccf50da.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://the-squishi-land-5ccf50da.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About The Squishi land
+An online store dedicated to selling squishies — soft, squeezable collectible toys that are popular among kids, teens, and stress-relief enthusiasts. The brand revolves around fun, cuteness, and tactile satisfaction, with a playful and colorful identity that appeals to a wide audience of squishy lovers and collectors.
+
+## Target Audience
+- חובבי סקווישים צעירים
+
+## Industry
+E-commerce
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://the-squishi-land-5ccf50da.zappy5.app/sitemap.xml
+- Robots: https://the-squishi-land-5ccf50da.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://the-squishi-land-5ccf50da.zappy5.app/llms-full.txt
+- Products (JSON): https://the-squishi-land-5ccf50da.zappy5.app/products.json
+- Products (Google Merchant RSS): https://the-squishi-land-5ccf50da.zappy5.app/product-feed.xml

@@ -7,73 +7,73 @@
 ## Pages
 
 ### בית
-https://the-squishi-land-5ccf50da.zappy5.app
+https://example.com
 חנות הסקווישים המובילה בישראל מציעה אוסף ענק של צעצועים רכים וסוחטים לכל גיל. התחילו לאסוף עוד היום והכניסו צבע ושמחה לחיים!
 
 ### עולמות סקווישי
-https://the-squishi-land-5ccf50da.zappy5.app/squishy-worlds
+https://example.com/squishy-worlds
 הכירו את עולמות הסקווישי השונים — מחיות חמודות ועד דמויות פנטזיה. כל עולם מציע חוויית מישוש ייחודית שתגרום לכם לרצות את כולם!
 
 ### מדריך לאספן
-https://the-squishi-land-5ccf50da.zappy5.app/collector-guide
+https://example.com/collector-guide
 המדריך השלם לאספני סקווישים: טיפים לבחירה, טיפול נכון ושדרוג האוסף. הפיכו כל לחיצה לחוויה מושלמת והפכו למומחים אמיתיים!
 
 ### אודות
-https://the-squishi-land-5ccf50da.zappy5.app/about
+https://example.com/about
 הכירו את החזון שלנו — להפיץ אושר ורוגע דרך סקווישים איכותיים. אנחנו בוחרים כל פריט באהבה כדי להבטיח לכם את חוויית המישוש הכי כיפית שיש.
 
 ### צור קשר
-https://the-squishi-land-5ccf50da.zappy5.app/contact
+https://example.com/contact
 יש שאלה על משלוח, הזמנה מיוחדת או סתם בא לכם לשתף אותנו באהבה לסקווישים? צרו קשר עכשיו — אנחנו תמיד כאן עם חיוך ותשובה מהירה!
 
 ### Products
-https://the-squishi-land-5ccf50da.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - The Squishi land
 
 ### Cart
-https://the-squishi-land-5ccf50da.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://the-squishi-land-5ccf50da.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://the-squishi-land-5ccf50da.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://the-squishi-land-5ccf50da.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://the-squishi-land-5ccf50da.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://the-squishi-land-5ccf50da.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - The Squishi land
 
 ### Category
-https://the-squishi-land-5ccf50da.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - The Squishi land
 
 ### תודה שפניתם אלינו
-https://the-squishi-land-5ccf50da.zappy5.app/thank-you
+https://example.com/thank-you
 The Squishi land - תודה שפניתם אלינו
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://the-squishi-land-5ccf50da.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://the-squishi-land-5ccf50da.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://the-squishi-land-5ccf50da.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -99,8 +99,8 @@ E-commerce
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://the-squishi-land-5ccf50da.zappy5.app/sitemap.xml
-- Robots: https://the-squishi-land-5ccf50da.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://the-squishi-land-5ccf50da.zappy5.app/llms-full.txt
-- Products (JSON): https://the-squishi-land-5ccf50da.zappy5.app/products.json
-- Products (Google Merchant RSS): https://the-squishi-land-5ccf50da.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

@@ -2,13 +2,13 @@
 
 An online store dedicated to selling squishies — soft, squeezable collectible toys that are popular among kids, teens, and stress-relief enthusiasts. The brand revolves around fun, cuteness, and tactile satisfaction, with a playful and colorful identity that appeals to a wide audience of squishy lovers and collectors.
 
-Source: https://the-squishi-land-5ccf50da.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלו את עולם הרכות — The Squishi land
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app
+URL: https://example.com
 Description: חנות הסקווישים המובילה בישראל מציעה אוסף ענק של צעצועים רכים וסוחטים לכל גיל. התחילו לאסוף עוד היום והכניסו צבע ושמחה לחיים!
 
 גלו את עולם הרכות — The Squishi land
@@ -538,7 +538,7 @@ Description: חנות הסקווישים המובילה בישראל מציעה 
 
 ## צללו לעולמות קסומים — The Squishi land
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/squishy-worlds
+URL: https://example.com/squishy-worlds
 Description: הכירו את עולמות הסקווישי השונים — מחיות חמודות ועד דמויות פנטזיה. כל עולם מציע חוויית מישוש ייחודית שתגרום לכם לרצות את כולם!
 
 צללו לעולמות קסומים — The Squishi land
@@ -932,7 +932,7 @@ Description: הכירו את עולמות הסקווישי השונים — מח
 
 ## סודות האספן המקצועי — The Squishi land
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/collector-guide
+URL: https://example.com/collector-guide
 Description: המדריך השלם לאספני סקווישים: טיפים לבחירה, טיפול נכון ושדרוג האוסף. הפיכו כל לחיצה לחוויה מושלמת והפכו למומחים אמיתיים!
 
 סודות האספן המקצועי — The Squishi land
@@ -1434,7 +1434,7 @@ Description: המדריך השלם לאספני סקווישים: טיפים ל�
 
 ## הסיפור המתוק מאחורי המותג — The Squishi land
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/about
+URL: https://example.com/about
 Description: הכירו את החזון שלנו — להפיץ אושר ורוגע דרך סקווישים איכותיים. אנחנו בוחרים כל פריט באהבה כדי להבטיח לכם את חוויית המישוש הכי כיפית שיש.
 
 הסיפור המתוק מאחורי המותג — The Squishi land
@@ -1802,7 +1802,7 @@ Description: הכירו את החזון שלנו — להפיץ אושר ורו�
 
 ## דברו איתנו בחיוך — The Squishi land
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש שאלה על משלוח, הזמנה מיוחדת או סתם בא לכם לשתף אותנו באהבה לסקווישים? צרו קשר עכשיו — אנחנו תמיד כאן עם חיוך ותשובה מהירה!
 
 דברו איתנו בחיוך — The Squishi land
@@ -2175,7 +2175,7 @@ Description: יש שאלה על משלוח, הזמנה מיוחדת או סתם 
 
 ## מוצרים
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - The Squishi land
 
 מוצרים - The Squishi land
@@ -2431,7 +2431,7 @@ Description: המוצרים שלנו - The Squishi land
 
 ## עגלת קניות
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - The Squishi land
@@ -2663,7 +2663,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - The Squishi land
@@ -3081,7 +3081,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - The Squishi land
@@ -3320,7 +3320,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - The Squishi land
@@ -3714,7 +3714,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - The Squishi land
@@ -3970,7 +3970,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - The Squishi land
@@ -4255,7 +4255,7 @@ The Squishi land מחויבת לשביעות רצון לקוחותיה. מדינ
 
 ## פרטי המוצר
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - The Squishi land
 
 פרטי המוצר - The Squishi land
@@ -4489,7 +4489,7 @@ Description: פרטי המוצר - The Squishi land
 
 ## מוצרים
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - The Squishi land
 
 מוצרים - The Squishi land
@@ -4747,7 +4747,7 @@ Description: מוצרים - The Squishi land
 
 ## מדיניות פרטיות
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5024,7 +5024,7 @@ The Squishi land ("החברה", "אנו", "שלנו") מחויבת להגן על
 
 ## הצהרת נגישות
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5310,7 +5310,7 @@ The Squishi land מחויבת להנגיש את השירותים לכלל הצי
 
 ## תנאי שימוש
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5615,7 +5615,7 @@ The Squishi land מספקת E-commerce דרך האתר. השירותים כפו�
 
 ## תודה שפניתם אלינו
 
-URL: https://the-squishi-land-5ccf50da.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: The Squishi land - תודה שפניתם אלינו
 
 תודה שפניתם אלינו
